@@ -13,7 +13,7 @@
 PORTAL="172.16.254.6"          # 认证服务器地址
 MIN_PORT="80"                   # /drcom/login 走 80
 UID_="YOUR_STUDENT_ID"          # 账号
-PWD_="YOUR_PASSWORD_ENCODED"    # 密码，特殊字符要 URL 编码（@ -> %40）
+PWD_="YOUR_PASSWORD"            # 密码；含 @ # & 等特殊字符时需 URL 编码（@ -> %40）
 IFACE="wlan0"
 INTERVAL=60                     # 检测间隔（秒）
 # ================
